@@ -1,0 +1,117 @@
+{
+  "businessInfo": {
+    "name": "City Car Care",
+    "tagline": "One Stop Solution for All Multi-Brand Cars",
+    "phone": "+91 9876543210",
+    "email": "info@citycarcare.com",
+    "address": {
+      "street": "Siruguppa Road",
+      "city": "Bellary",
+      "state": "Karnataka",
+      "country": "India",
+      "postalCode": "583103"
+    },
+    "workingHours": {
+      "days": "Monday - Sunday",
+      "open": "9:00 AM",
+      "close": "6:00 PM"
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/citycarcare",
+      "twitter": "https://twitter.com/citycarcare",
+      "instagram": "https://instagram.com/citycarcare",
+      "whatsapp": "https://wa.me/919876543210"
+    }
+  },
+  "services": [
+    {
+      "id": "general-maintenance",
+      "icon": "fa-wrench",
+      "title": "General Maintenance",
+      "description": "Regular servicing, oil changes, filter replacements, and routine checkups"
+    },
+    {
+      "id": "battery-electrical",
+      "icon": "fa-car-battery",
+      "title": "Battery & Electrical",
+      "description": "Battery replacement, starter repair, alternator service, electrical diagnostics"
+    },
+    {
+      "id": "engine-repair",
+      "icon": "fa-cog",
+      "title": "Engine Repair",
+      "description": "Engine diagnostics, overhaul, repair, and performance tuning"
+    },
+    {
+      "id": "body-paint",
+      "icon": "fa-spray-can",
+      "title": "Body & Paint",
+      "description": "Dent removal, panel replacement, painting, and detailing services"
+    },
+    {
+      "id": "suspension-brakes",
+      "icon": "fa-steering-wheel",
+      "title": "Suspension & Brakes",
+      "description": "Brake service, suspension repair, wheel alignment, and balancing"
+    },
+    {
+      "id": "detailing",
+      "icon": "fa-soap",
+      "title": "Detailing & Care",
+      "description": "Car washing, waxing, interior cleaning, and protective coatings"
+    }
+  ],
+  "brands": [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata Motors",
+    "Honda",
+    "Toyota",
+    "Mahindra",
+    "Kia",
+    "Renault"
+  ],
+  "features": [
+    {
+      "number": "01",
+      "title": "Expert Technicians",
+      "description": "Certified professionals with years of experience in multi-brand car servicing"
+    },
+    {
+      "number": "02",
+      "title": "Genuine Parts",
+      "description": "Only original and high-quality parts used for all repairs and replacements"
+    },
+    {
+      "number": "03",
+      "title": "Advanced Equipment",
+      "description": "State-of-the-art diagnostic and repair equipment for accurate servicing"
+    },
+    {
+      "number": "04",
+      "title": "Competitive Pricing",
+      "description": "Transparent pricing with no hidden charges, best value for money"
+    },
+    {
+      "number": "05",
+      "title": "Quick Service",
+      "description": "Fast turnaround time without compromising on quality and standards"
+    },
+    {
+      "number": "06",
+      "title": "Free Consultation",
+      "description": "Expert advice and guidance for all your car maintenance needs"
+    }
+  ],
+  "colors": {
+    "primary": "#ff6b35",
+    "secondary": "#004e89",
+    "darkBg": "#1a1a1a",
+    "lightBg": "#f5f5f5",
+    "textDark": "#333333",
+    "textLight": "#666666",
+    "white": "#ffffff"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-07-29"
+}

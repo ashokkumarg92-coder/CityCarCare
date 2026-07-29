@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="City Car Care - One stop solution for all multi-brand cars in Bellary">
+    <meta name="theme-color" content="#ff6b35">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="City Car Care">
+    <title>City Car Care | Professional Car Service Center - Bellary</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23ff6b35' width='192' height='192'/><text x='50%' y='50%' font-size='80' font-weight='bold' fill='white' text-anchor='middle' dy='.3em' font-family='Arial'>CCC</text></svg>">
+</head>
+<body>
+    <!-- Top Decorative Bar -->
+    <div class="top-bar"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-car"></i>
+                <span>City Car Care</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="navbar-bottom-line"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (1).jpeg" alt="City Car Care Storefront" class="hero-slide active">
+            <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (7).jpeg" alt="Workshop Exterior" class="hero-slide">
+            <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM.jpeg" alt="Parking Area" class="hero-slide">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to City Car Care</h1>
+            <p>Your One-Stop Solution for Multi-Brand Car Services</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('services')">Explore Services</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('gallery')">View Gallery</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Info Section -->
+    <section class="location-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Our Location</h3>
+                    <p>Siruguppa Road, Bellary<br>Karnataka, India</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:+919876543210">+91 9876543210</a></p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Working Hours</h3>
+                    <p>Mon - Sun: 9:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="header-line"></div>
+                <h2>Our Services</h2>
+                <div class="header-line"></div>
+            </div>
+            <p class="section-subtitle">Complete car care solutions for all brands</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>General Maintenance</h3>
+                    <p>Regular servicing, oil changes, filter replacements, and routine checkups</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-battery"></i>
+                    </div>
+                    <h3>Battery & Electrical</h3>
+                    <p>Battery replacement, starter repair, alternator service, electrical diagnostics</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Engine Repair</h3>
+                    <p>Engine diagnostics, overhaul, repair, and performance tuning</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <h3>Body & Paint</h3>
+                    <p>Dent removal, panel replacement, painting, and detailing services</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-steering-wheel"></i>
+                    </div>
+                    <h3>Suspension & Brakes</h3>
+                    <p>Brake service, suspension repair, wheel alignment, and balancing</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-soap"></i>
+                    </div>
+                    <h3>Detailing & Care</h3>
+                    <p>Car washing, waxing, interior cleaning, and protective coatings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us" id="about">
+        <div class="container">
+            <div class="section-header-light">
+                <h2>Why Choose City Car Care?</h2>
+                <div class="header-accent"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-number">01</div>
+                    <h3>Expert Technicians</h3>
+                    <p>Certified professionals with years of experience in multi-brand car servicing</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">02</div>
+                    <h3>Genuine Parts</h3>
+                    <p>Only original and high-quality parts used for all repairs and replacements</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">03</div>
+                    <h3>Advanced Equipment</h3>
+                    <p>State-of-the-art diagnostic and repair equipment for accurate servicing</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">04</div>
+                    <h3>Competitive Pricing</h3>
+                    <p>Transparent pricing with no hidden charges, best value for money</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">05</div>
+                    <h3>Quick Service</h3>
+                    <p>Fast turnaround time without compromising on quality and standards</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">06</div>
+                    <h3>Free Consultation</h3>
+                    <p>Expert advice and guidance for all your car maintenance needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="header-line"></div>
+                <h2>Our Facility & Work</h2>
+                <div class="header-line"></div>
+            </div>
+            <p class="section-subtitle">Professional service center with modern equipment</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (1).jpeg" alt="Storefront">
+                    <div class="gallery-overlay">
+                        <p>Main Storefront</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (3).jpeg" alt="Car Service">
+                    <div class="gallery-overlay">
+                        <p>Professional Service</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (2).jpeg" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <p>Modern Workshop</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (5).jpeg" alt="Car Wash">
+                    <div class="gallery-overlay">
+                        <p>Car Wash Area</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (6).jpeg" alt="Workshop Interior">
+                    <div class="gallery-overlay">
+                        <p>Workshop Interior</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (7).jpeg" alt="Facility">
+                    <div class="gallery-overlay">
+                        <p>Service Area</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM.jpeg" alt="Parking">
+                    <div class="gallery-overlay">
+                        <p>Parking Area</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-07-29 at 10.01.40 AM (4).jpeg" alt="Services Board">
+                    <div class="gallery-overlay">
+                        <p>Services & Insurance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="header-line"></div>
+                <h2>Get in Touch</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Siruguppa Road, Bellary<br>Karnataka 583103</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919876543210">+91 9876543210</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@citycarcare.com">info@citycarcare.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Monday - Sunday<br>9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>City Car Care</h4>
+                    <p>Your trusted partner for all multi-brand car maintenance and repairs</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">General Maintenance</a></li>
+                        <li><a href="#services">Body & Paint</a></li>
+                        <li><a href="#services">Engine Repair</a></li>
+                        <li><a href="#services">Detailing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 City Car Care. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
