@@ -162,7 +162,8 @@ body {
 }
 
 .hero-content {
-    position: relative;
+    position: absolute;
+    top: 10%;      /* Move text upward */
     z-index: 3;
     text-align: center;
     animation: fadeInUp 1s ease;
