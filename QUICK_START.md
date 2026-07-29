@@ -105,15 +105,15 @@ Replace these in the files:
 
 1. **Phone Number**
    - Current: `+919876543210`
-   - File: `index.html` (multiple locations)
+   - File: `home.html` (multiple locations)
 
 2. **Email**
    - Current: `info@citycarcare.com`
-   - File: `index.html` (footer and contact)
+   - File: `home.html` (footer and contact)
 
 3. **Address**
    - Current: `Siruguppa Road, Bellary, Karnataka 583103`
-   - File: `index.html` (hero section)
+   - File: `home.html` (hero section)
 
 4. **Social Media**
    - File: Footer section (update href attributes)
