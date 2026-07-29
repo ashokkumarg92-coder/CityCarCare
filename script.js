@@ -31,7 +31,7 @@ function nextSlide() {
 
 // Auto-rotate slides every 5 seconds
 if (heroSlides.length > 0) {
-    setInterval(nextSlide, 5000);
+    setInterval(nextSlide, 2000);
 }
 
 // ==================== Smooth Scroll Helper ====================
