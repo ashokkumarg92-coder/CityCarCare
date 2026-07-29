@@ -210,7 +210,7 @@ The line below breathes and glows!
 ## 🚀 How to View
 
 **Open in Browser:**
-1. Double-click `index.html`
+1. Double-click `home.html`
 2. Scroll to see all the animated borders!
 3. Top bar starts immediately
 4. Each section has its own decorated header

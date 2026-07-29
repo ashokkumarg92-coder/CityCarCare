@@ -2,7 +2,7 @@
 const CACHE_NAME = 'city-car-care-v1';
 const urlsToCache = [
   '/',
-  '/index.html',
+  '/home.html',
   '/styles.css',
   '/script.js'
 ];
@@ -55,7 +55,7 @@ self.addEventListener('fetch', (event) => {
         });
       })
       .catch(() => {
-        return caches.match('/index.html');
+        return caches.match('/home.html');
       })
   );
 });

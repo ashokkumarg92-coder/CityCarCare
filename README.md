@@ -87,10 +87,10 @@ CityCarCare/
 ## 🚀 Getting Started
 
 ### Option 1: Direct File Access
-Simply open `index.html` in a web browser:
+Simply open `home.html` in a web browser:
 ```bash
 cd c:\Users\DELL\IdeaProjects\CityCarCare
-# Then open index.html in your browser
+# Then open home.html in your browser
 ```
 
 ### Option 2: Using a Local Server (Recommended)
@@ -137,7 +137,7 @@ The website is optimized for:
 
 ### Change Business Information
 
-In `index.html`, update:
+In `home.html`, update:
 1. **Phone Number**: Search for `+919876543210`
 2. **Email**: Search for `info@citycarcare.com`
 3. **Address**: Search for `Siruguppa Road, Bellary`
@@ -268,7 +268,7 @@ git push -u origin main
 ## 📞 Support & Maintenance
 
 ### To Update Contact Information:
-1. Open `index.html`
+1. Open `home.html`
 2. Search for the old information
 3. Replace with new details
 4. Save and upload to your server
@@ -276,7 +276,7 @@ git push -u origin main
 ### To Add New Features:
 - JavaScript: Modify `script.js`
 - Styling: Update `styles.css`
-- Content: Edit `index.html`
+- Content: Edit `home.html`
 
 ### To Monitor Performance:
 1. Run Google Lighthouse audit
